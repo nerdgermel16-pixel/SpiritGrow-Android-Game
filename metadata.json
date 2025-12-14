@@ -1,0 +1,7 @@
+{
+  "name": "Spirit Grow: Garden of Grace",
+  "description": "A peaceful, gamified spiritual journey where you grow a digital garden by engaging with scripture, trivia, and prayer challenges powered by AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
